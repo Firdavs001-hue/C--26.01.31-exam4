@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\bin\Debug\net10.0\task7.exe
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\bin\Debug\net10.0\task7.deps.json
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\bin\Debug\net10.0\task7.runtimeconfig.json
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\bin\Debug\net10.0\task7.dll
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\bin\Debug\net10.0\task7.pdb
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.AssemblyInfo.cs
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.dll
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\refint\task7.dll
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.pdb
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\task7.genruntimeconfig.cache
+C:\Users\User\Desktop\С#-26.01.31-exam4\task7\obj\Debug\net10.0\ref\task7.dll
